@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad de Conector</title>
+<link rel="icon" href="icono.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+  <p><a href="./">← Conector</a></p>
+  <section>
+    <h1>Política de privacidad</h1>
+    <p class="fecha">Última actualización: 28 de noviembre de 2026</p>
+    <p>Esta política se aplica a <b>Conector</b> para Android (Google Play) y para Windows. Conector es gratuito,
+      no tiene publicidad, no pide crear una cuenta y su responsable no recoge, vende ni comparte datos personales.</p>
+
+    <h2>1. Qué datos no recogemos</h2>
+    <p>No hay servidores propios de Conector. No recibimos ni guardamos lo que ves en la pantalla, lo que escribes,
+      el contenido del portapapeles, los archivos que envías, tu ubicación, tus contactos ni identificadores
+      publicitarios. La app no incluye analíticas, informes de errores de terceros ni publicidad.</p>
+
+    <h2>2. Cómo se conectan tus dispositivos</h2>
+    <p>La pantalla, el ratón, el teclado, el portapapeles y los archivos viajan directamente entre tus dispositivos
+      emparejados con WebRTC, cifrados de extremo a extremo (DTLS/SRTP) y con una identidad propia de cada
+      dispositivo. Para que dos dispositivos se encuentren sin abrir puertos en el router se usan estos servicios
+      de terceros:</p>
+    <ul>
+      <li><b>Metered</b> (metered.ca): señalización para que los dispositivos se encuentren y, si no hay conexión
+        directa, retransmisión (TURN). Solo transporta mensajes ya cifrados por Conector y no puede leer su
+        contenido. Como cualquier servidor de internet, ve la dirección IP de cada conexión.</li>
+      <li><b>Servidores STUN</b> de Google y de Metered: solo indican a cada dispositivo su dirección IP pública
+        para poder establecer la conexión directa.</li>
+    </ul>
+    <p>Estos proveedores tratan esas direcciones IP según sus propias políticas de privacidad.</p>
+
+    <h2>3. Datos que se guardan solo en tus dispositivos</h2>
+    <ul>
+      <li>Las claves de identidad del dispositivo y la lista de dispositivos emparejados con sus permisos.</li>
+      <li>Un <b>registro de actividad</b> (conexiones, permisos, archivos enviados o recibidos y apagados) con el
+        nombre del dispositivo y la fecha. Se borra automáticamente a los 90 días.</li>
+      <li>Tus preferencias (tema, modo de control, carpeta compartida).</li>
+    </ul>
+    <p>Nada de esto sale del dispositivo ni se incluye en las copias de seguridad en la nube. Desinstalar la app lo
+      borra. «Olvidar» un dispositivo le quita el acceso al instante.</p>
+
+    <h2>4. Permisos de Android</h2>
+    <ul>
+      <li><b>Servicio de accesibilidad</b>: solo para que un dispositivo emparejado al que tú has dado permiso pueda
+        tocar y escribir en este durante una sesión que tú aceptas. No se usa para leer ni guardar el contenido de
+        la pantalla ni de otras apps.</li>
+      <li><b>Captura de pantalla</b>: Android pide tu consentimiento en cada sesión; la imagen solo va, cifrada, al
+        dispositivo que te controla.</li>
+      <li><b>Notificaciones y servicio en primer plano</b>: para mostrar que hay una sesión activa y poder
+        cortarla.</li>
+      <li><b>Inicio al encender</b>: para estar disponible para tus dispositivos emparejados si lo activas.</li>
+      <li><b>Carpeta compartida</b>: solo la carpeta que tú eliges, para enviar y recibir archivos.</li>
+    </ul>
+
+    <h2>5. Menores</h2>
+    <p>Conector no está dirigido a menores de 13 años y no recoge datos de nadie.</p>
+
+    <h2>6. Cambios y contacto</h2>
+    <p>Si esta política cambia, se publicará aquí con su nueva fecha. Para cualquier duda sobre privacidad:
+      <a href="mailto:androidtorrejoncillo1@gmail.com">androidtorrejoncillo1@gmail.com</a>.</p>
+  </section>
+</main>
+</body>
+</html>
